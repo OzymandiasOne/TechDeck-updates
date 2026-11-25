@@ -1,11 +1,11 @@
 {
-  "version": "0.8.10",
-  "latest_version": "0.8.10",
+  "version": "0.8.11",
+  "latest_version": "0.8.11",
   "min_supported_version": "0.7.4",
   "min_version": "0.7.0",
   "critical": false,
   "mandatory": false,
-  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.10/TechDeck-0.8.10-Setup.exe",
-  "sha256": "b4a37c9ea64074a35d6fcee0e379ac7d5fa5f225b2a6db9a3b8048d784918074",
-  "release_notes": "Both changes in this one came from the feedback you sent. Thank you for\nkeeping it coming :)\n\n\n\n922 Kitting: the kitting paperwork now opens with the batch's material pull\nlist, filled out and bound in front of each kit. The numbers come off the\nbatch's Pallet & Rod Organizer, and the filled pull list workbook also lands\nnext to the PDF, so you can still add to it by hand.\n\n\n\n922 Production Packets now pulls a print for every part made: the same tube\non two orders used to be counted once, so the cutting list ran a tube short\nand the packet held a single print. Both carry every part now, and each\norder's prints sit behind that order's own stamped assembly sheet.\n\n\n\n922 Production Packets, the pallet covers: the batch number now actually\nprints (every batch's covers said BATCH 508), each pallet keeps its own\ncolor now (1 green, 2 gold, 3 blue) instead of all green, and an order is\nnow marked yellow when any of its materials is saw cut."
+  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.11/TechDeck-0.8.11-Setup.exe",
+  "sha256": "593bb135c01b43f8a853cba739c82d069515b9d5b508857da662d13bf7dc6991",
+  "release_notes": "Assistant now persists & pops out its own window:  click \"Pop out\" at the\ntop of the Assistant tab and it becomes a small panel that stays on top\nof whatever page you're on, so you can keep it in view while you run your apps.\nDrag the panel around (dragging to a side of the window snaps it to that side)\nor resize it from any edge.\n\n\n\n922 Production Packets now opens with the same toggleable steps window as\n922 & 911 Setup, so you choose what runs.\n\n\n\n922 Production Packets, the cutting list: cell E1 of each sheet now shows\nthe total length needed for that sheet, and the sheets are now in order\n(SAW.1, SAW.2, then 1.1, 1.2, 1.3, and so on).\n\n\n\n922 Production Packets pallet covers: the header now matches its\npallet's color.\n\n\n\n911 Setup: Part Description on the inspection sheets was coming out blank,\nbecause the formulas that fill it went missing from both SACO templates on\nOctober 23. The templates have since been fixed. 911 Setup now also\nfills Part Description itself if those formulas ever go missing again, and\na popup tells you the template needs fixing.\n\n\n\n911 SSPO Invoicing Prep: the invoice date now shows in the invoice workbook\ninstead of ######."
 }
