@@ -1,11 +1,11 @@
 {
-  "version": "0.8.11",
-  "latest_version": "0.8.11",
+  "version": "0.8.12",
+  "latest_version": "0.8.12",
   "min_supported_version": "0.7.4",
   "min_version": "0.7.0",
   "critical": false,
   "mandatory": false,
-  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.11/TechDeck-0.8.11-Setup.exe",
-  "sha256": "593bb135c01b43f8a853cba739c82d069515b9d5b508857da662d13bf7dc6991",
-  "release_notes": "Assistant now persists & pops out its own window:  click \"Pop out\" at the\ntop of the Assistant tab and it becomes a small panel that stays on top\nof whatever page you're on, so you can keep it in view while you run your apps.\nDrag the panel around (dragging to a side of the window snaps it to that side)\nor resize it from any edge.\n\n\n\n922 Production Packets now opens with the same toggleable steps window as\n922 & 911 Setup, so you choose what runs.\n\n\n\n922 Production Packets, the cutting list: cell E1 of each sheet now shows\nthe total length needed for that sheet, and the sheets are now in order\n(SAW.1, SAW.2, then 1.1, 1.2, 1.3, and so on).\n\n\n\n922 Production Packets pallet covers: the header now matches its\npallet's color.\n\n\n\n911 Setup: Part Description on the inspection sheets was coming out blank,\nbecause the formulas that fill it went missing from both SACO templates on\nOctober 23. The templates have since been fixed. 911 Setup now also\nfills Part Description itself if those formulas ever go missing again, and\na popup tells you the template needs fixing.\n\n\n\n911 SSPO Invoicing Prep: the invoice date now shows in the invoice workbook\ninstead of ######."
+  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.12/TechDeck-0.8.12-Setup.exe",
+  "sha256": "39cdd77733f55fbe271cecc519308f396ff2964367a53ccc9a8cd64368aec84c",
+  "release_notes": "911 SSPO Invoicing Prep: close-out dates now pick up where your last\nclose-out left off. The \"From\" date opens on the day after the last close-out\nyou ran on your computer, so nests you already closed out don't come out\nagain. If the dates you pick overlap your last close-out, an orange line\nunder the dates tells you which days were already closed out.\n\n\n\n911 SSPO Invoicing Prep: \"PARTIAL 1\" on the pricing master now matches the\nfirst shipment on the forecast, where the SubGroup is left blank (those nests\nwere coming out with no invoice number).\n\n\n\n911 SSPO Invoicing Prep, heads up: the first run after this update won't know\nyour last close-out yet, so check the \"From\" date that one time.\n\n\n\n911 Setup: Inspection Sheets would sometimes stop partway with a \"'bool'\nobject is not callable\" error. TechDeck now handles this scenario, and all of\nthe apps that interface with Excel are updated accordingly.\n\n\n\n922 FormingFinder: a part with \"BEND?\" in its PO notes is now treated as a\nquestion, not a bend. The console now reads out those parts so you can change\nthe note to just \"BEND\" if the part really is formed. Batch Auditor now also\nreads the note the same way."
 }
