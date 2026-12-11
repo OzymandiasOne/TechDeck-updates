@@ -1,11 +1,11 @@
 {
-  "version": "0.8.12",
-  "latest_version": "0.8.12",
+  "version": "0.8.13",
+  "latest_version": "0.8.13",
   "min_supported_version": "0.7.4",
   "min_version": "0.7.0",
   "critical": false,
   "mandatory": false,
-  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.12/TechDeck-0.8.12-Setup.exe",
-  "sha256": "39cdd77733f55fbe271cecc519308f396ff2964367a53ccc9a8cd64368aec84c",
-  "release_notes": "911 SSPO Invoicing Prep: close-out dates now pick up where your last\nclose-out left off. The \"From\" date opens on the day after the last close-out\nyou ran on your computer, so nests you already closed out don't come out\nagain. If the dates you pick overlap your last close-out, an orange line\nunder the dates tells you which days were already closed out.\n\n\n\n911 SSPO Invoicing Prep: \"PARTIAL 1\" on the pricing master now matches the\nfirst shipment on the forecast, where the SubGroup is left blank (those nests\nwere coming out with no invoice number).\n\n\n\n911 SSPO Invoicing Prep, heads up: the first run after this update won't know\nyour last close-out yet, so check the \"From\" date that one time.\n\n\n\n911 Setup: Inspection Sheets would sometimes stop partway with a \"'bool'\nobject is not callable\" error. TechDeck now handles this scenario, and all of\nthe apps that interface with Excel are updated accordingly.\n\n\n\n922 FormingFinder: a part with \"BEND?\" in its PO notes is now treated as a\nquestion, not a bend. The console now reads out those parts so you can change\nthe note to just \"BEND\" if the part really is formed. Batch Auditor now also\nreads the note the same way."
+  "download_url": "https://github.com/OzymandiasOne/TechDeck/releases/download/v0.8.13/TechDeck-0.8.13-Setup.exe",
+  "sha256": "1b734441a8bd6a2aeab94eaf29b3e6d06f6b0415262a240bb4003a0702089674",
+  "release_notes": "New app, 911 Plate Times: gives you the plate cut time for every nest in a\nfolder, straight from the nest packages. It's made for jobs and quotes that\ncome with no EB batch list, like Rhoads jobs. The times are worked out the\nsame way 911 SSPO Award Review does it, and a nest saved more than once is\nonly counted once. Pick the job or quote folder. The nest packages can be in\nsubfolders.\n\n\n\n911 Plate Times, heads up: the times come from finished D911 jobs. If you run\na finished Rhoads job through it, let me know how the hours compare.\n\n\n\n911 SSPO Award Review: the Work Order column is now wide enough to read.\n\n\n\n922 Production Packets: step 2 now finds the 1Ds in the batch's TechDeck\nPackets folder on its own, so it no longer asks you for a folder. If there are\nno 1Ds there yet, step 2 is skipped, so you can leave it checked on a batch's\nfirst run.\n\n\n\nTechDeck could freeze while you picked a file or folder with the Sentry\nDrone. That's fixed now.\n\n\n\nMy House: the moon now comes out on the Fireworks background."
 }
